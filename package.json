@@ -51,8 +51,8 @@
     "oxfmt": "~0.51.0",
     "gulp": "~4.0.2",
     "gulp-zip": "~5.1.0",
-    "sass": "~1.106.0",
-    "sass-loader": "~17.0.1",
+    "sass": "~1.108.2",
+    "sass-loader": "~17.1.1",
     "vue-template-compiler": "~2.6.14"
   },
   "allowScripts": {
