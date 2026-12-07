@@ -3,7 +3,7 @@
     <vxe-grid ref="gridRef" v-bind="gridOptions">
       <template #action="{ row }">
         <vxe-link status="primary" icon="vxe-icon-association-form" :router-link="{ name: 'DemoOneDetails', query: { id: row._id } }" permission-code="DemoOneDetails">详情</vxe-link>
-        <vxe-button mode="text" status="error" icon="vxe-icon-delete" @click="removeRow(row)" permission-code="demoOneActionDelete">删除</vxe-button>
+        <vxe-button mode="text" status="error" icon="vxe-icon-delete" permission-code="demoOneActionDelete" @click="removeRow(row)">删除</vxe-button>
       </template>
     </vxe-grid>
   </PageView>
@@ -76,7 +76,7 @@ const gridOptions = reactive<VxeGridProps<DemoVO>>({
     { field: 'describe', title: '描述', width: 200, editRender: { name: 'VxeInput' } },
     { field: 'updateTime', title: '最后更新时间', width: 160, formatter: 'FormatDateTime', sortable: true },
     { field: 'createTime', title: '创建时间', width: 160, formatter: 'FormatDateTime', sortable: true },
-    { field: 'action', title: '操作', fixed: 'right', width: 160, slots: { default: 'action' } }
+    { field: 'action', title: '操作', fixed: 'right', width: 160, permissionCode: 'DemoOneDetails|demoOneActionDelete', slots: { default: 'action' } }
   ],
   proxyConfig: {
     form: true,

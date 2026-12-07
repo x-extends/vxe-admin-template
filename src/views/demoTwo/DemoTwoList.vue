@@ -8,7 +8,7 @@
 
       <template #action="{ row }">
         <vxe-link status="primary" icon="vxe-icon-edit" :router-link="{ name: 'DemoTwoEdit', query: { id: row._id } }" permission-code="DemoTwoEdit">编辑</vxe-link>
-        <vxe-button mode="text" status="error" icon="vxe-icon-delete" @click="removeRow(row)" permission-code="demoTwoActionDelete">删除</vxe-button>
+        <vxe-button mode="text" status="error" icon="vxe-icon-delete" permission-code="demoTwoActionDelete" @click="removeRow(row)">删除</vxe-button>
       </template>
     </vxe-grid>
   </PageView>
@@ -70,7 +70,7 @@ const gridOptions = reactive<VxeGridProps<DemoVO>>({
     { field: 'describe', title: '描述', width: 200 },
     { field: 'updateTime', title: '最后更新时间', width: 160, formatter: 'FormatDateTime', sortable: true },
     { field: 'createTime', title: '创建时间', width: 160, formatter: 'FormatDateTime', sortable: true },
-    { field: 'action', title: '操作', fixed: 'right', width: 160, slots: { default: 'action' } }
+    { field: 'action', title: '操作', fixed: 'right', width: 160, permissionCode: 'DemoTwoEdit|demoTwoActionDelete', slots: { default: 'action' } }
   ],
   proxyConfig: {
     form: true,

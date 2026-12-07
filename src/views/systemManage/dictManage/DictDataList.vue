@@ -76,7 +76,7 @@ const gridOptions = reactive<VxeGridProps<DictVO>>({
     { field: 'attr3', title: '扩展字段3', minWidth: 120, editRender: { name: 'VxeInput' } },
     { field: 'updateTime', title: '最后更新时间', width: 160, formatter: 'FormatDateTime', sortable: true },
     { field: 'createTime', title: '创建时间', width: 160, formatter: 'FormatDateTime', sortable: true },
-    { field: 'action', title: '操作', fixed: 'right', width: 80, slots: { default: 'action' } }
+    { field: 'action', title: '操作', fixed: 'right', width: 80, permissionCode: 'dictManageActionDelete', slots: { default: 'action' } }
   ],
   proxyConfig: {
     form: true,

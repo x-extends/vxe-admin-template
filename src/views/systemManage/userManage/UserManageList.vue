@@ -30,10 +30,7 @@
       </template>
 
       <template #action="{ row }">
-        <vxe-button
-          v-if="userStore.userRoleLevel < row.roleLevel" mode="text" status="error" icon="vxe-icon-delete"
-          permission-code="userManageActionDelete" @click="removeRow(row)"
-        ></vxe-button>
+        <vxe-button v-if="userStore.userRoleLevel < row.roleLevel" mode="text" status="error" icon="vxe-icon-delete" permission-code="userManageActionDelete" @click="removeRow(row)"></vxe-button>
       </template>
     </vxe-grid>
   </PageView>
@@ -190,7 +187,7 @@ const gridOptions = reactive<VxeGridProps<UserVO>>({
     { field: 'email', title: '邮箱', minWidth: 220, editRender: { name: 'VxeInput' } },
     { field: 'createTime', title: '注册时间', width: 160, formatter: 'FormatDateTime', sortable: true },
     { field: 'updateTime', title: '最后更新时间', width: 160, formatter: 'FormatDateTime', sortable: true },
-    { field: 'action', title: '操作', fixed: 'right', width: 80, slots: { default: 'action' } }
+    { field: 'action', title: '操作', fixed: 'right', width: 80, permissionCode: 'userManageActionDelete', slots: { default: 'action' } }
   ],
   proxyConfig: {
     sort: true,

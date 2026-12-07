@@ -5,15 +5,15 @@
   "version": "4.0.0",
   "type": "module",
   "scripts": {
-    "update": "npm install",
-    "serve": "npm run dev",
+    "update": "pnpm install --no-frozen-lockfile",
+    "serve": "pnpm run dev",
     "dev": "vite",
     "lint:es": "eslint src",
     "lint:ox": "oxfmt --check src/**",
     "esfix": "eslint --fix src",
     "oxfix": "oxfmt src/** --write",
     "build": "vue-tsc && vite build",
-    "build:zip": "npm run build",
+    "build:zip": "pnpm run build",
     "preview": "vite preview",
     "clean:all": "node scripts/clean-all"
   },

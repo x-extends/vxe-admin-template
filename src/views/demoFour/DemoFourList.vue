@@ -7,8 +7,8 @@
       </template>
 
       <template #action="{ row }">
-        <vxe-button mode="text" status="primary" icon="vxe-icon-edit"  permission-code="demoThreeActionUpdate" @click="editRow(row)">编辑</vxe-button>
-        <vxe-button mode="text" status="error" icon="vxe-icon-delete" @click="removeRow(row)" permission-code="demoThreeActionDelete">删除</vxe-button>
+        <vxe-button mode="text" status="primary" icon="vxe-icon-edit" permission-code="demoThreeActionUpdate" @click="editRow(row)">编辑</vxe-button>
+        <vxe-button mode="text" status="error" icon="vxe-icon-delete" permission-code="demoThreeActionDelete" @click="removeRow(row)">删除</vxe-button>
       </template>
     </vxe-grid>
 
@@ -77,7 +77,7 @@ const gridOptions = reactive<VxeGridProps<DemoVO>>({
     { field: 'describe', title: '描述', width: 200 },
     { field: 'updateTime', title: '最后更新时间', width: 160, formatter: 'FormatDateTime', sortable: true },
     { field: 'createTime', title: '创建时间', width: 160, formatter: 'FormatDateTime', sortable: true },
-    { field: 'action', title: '操作', fixed: 'right', width: 160, slots: { default: 'action' } }
+    { field: 'action', title: '操作', fixed: 'right', width: 160, permissionCode: 'demoThreeActionUpdate|demoThreeActionDelete', slots: { default: 'action' } }
   ],
   proxyConfig: {
     form: true,

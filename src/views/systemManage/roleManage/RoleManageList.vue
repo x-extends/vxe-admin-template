@@ -2,8 +2,7 @@
   <PageView>
     <vxe-grid ref="gridRef" v-bind="gridOptions" v-on="gridEvents">
       <template #action="{ row }">
-        <vxe-button v-if="userStore.userRoleLevel < row.level" mode="text" status="error" icon="vxe-icon-delete"
-          permission-code="roleManageActionDelete" @click="removeRow(row)"></vxe-button>
+        <vxe-button v-if="userStore.userRoleLevel < row.level" mode="text" status="error" icon="vxe-icon-delete" permission-code="roleManageActionDelete" @click="removeRow(row)"></vxe-button>
       </template>
     </vxe-grid>
   </PageView>
@@ -136,7 +135,7 @@ const gridOptions = reactive<VxeGridProps<RoleVO>>({
     { field: 'remark', title: '备注', minWidth: 300 },
     { field: 'updateTime', title: '最后更新时间', width: 160, formatter: 'FormatDateTime', sortable: true },
     { field: 'createTime', title: '创建时间', width: 160, formatter: 'FormatDateTime', sortable: true },
-    { field: 'action', title: '操作', fixed: 'right', width: 80, slots: { default: 'action' } }
+    { field: 'action', title: '操作', fixed: 'right', width: 80, permissionCode: 'roleManageActionDelete', slots: { default: 'action' } }
   ],
   proxyConfig: {
     sort: true,
