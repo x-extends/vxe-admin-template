@@ -178,7 +178,7 @@ export default {
         { field: 'email', title: '邮箱', minWidth: 220, editRender: { name: 'VxeInput' } },
         { field: 'createTime', title: '注册时间', width: 160, formatter: 'FormatDateTime', sortable: true },
         { field: 'updateTime', title: '最后更新时间', width: 160, formatter: 'FormatDateTime', sortable: true },
-        { field: 'action', title: '操作', fixed: 'right', width: 80, slots: { default: 'action' } }
+        { field: 'action', title: '操作', fixed: 'right', width: 80, permissionCode: 'userManageActionDelete', slots: { default: 'action' } }
       ],
       proxyConfig: {
         sort: true,

@@ -78,7 +78,7 @@ export default {
         { field: 'describe', title: '描述', width: 200 },
         { field: 'updateTime', title: '最后更新时间', width: 160, formatter: 'FormatDateTime', sortable: true },
         { field: 'createTime', title: '创建时间', width: 160, formatter: 'FormatDateTime', sortable: true },
-        { field: 'action', title: '操作', fixed: 'right', width: 160, slots: { default: 'action' } }
+        { field: 'action', title: '操作', fixed: 'right', width: 160, permissionCode: 'demoThreeActionUpdate|demoThreeActionDelete', slots: { default: 'action' } }
       ],
       proxyConfig: {
         form: true,

@@ -92,7 +92,7 @@ export default {
         { field: 'routeCodes', title: '关联路由', minWidth: 500, editRender: routeCodesEditRender },
         { field: 'updateTime', title: '最后更新时间', width: 160, formatter: 'FormatDateTime' },
         { field: 'createTime', title: '创建时间', width: 160, formatter: 'FormatDateTime' },
-        { field: 'action', title: '操作', fixed: 'right', width: 80, slots: { default: 'action' } }
+        { field: 'action', title: '操作', fixed: 'right', width: 80, permissionCode: 'permissionsManageActionDelete', slots: { default: 'action' } }
       ],
       proxyConfig: {
         ajax: {

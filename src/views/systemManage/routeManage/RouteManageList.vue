@@ -131,7 +131,7 @@ export default {
         { field: 'sort', title: '排序', width: 100, editRender: { name: 'VxeNumberInput' } },
         { field: 'updateTime', title: '最后更新时间', width: 160, formatter: 'FormatDateTime' },
         { field: 'createTime', title: '创建时间', width: 160, formatter: 'FormatDateTime' },
-        { field: 'action', title: '操作', fixed: 'right', width: 100, slots: { default: 'action' } }
+        { field: 'action', title: '操作', fixed: 'right', width: 100, permissionCode: 'routeManageActionInsert|routeManageActionDelete', slots: { default: 'action' } }
       ],
       proxyConfig: {
         ajax: {
