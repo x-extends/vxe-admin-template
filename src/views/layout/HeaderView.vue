@@ -33,7 +33,7 @@
         </vxe-pulldown>
       </span>
 
-      <span v-if="userInfo.roleList && userInfo.roleList.length > 1" class="right-item">
+      <span v-if="userInfo && userInfo.roleList && userInfo.roleList.length > 1" class="right-item">
         <span class="right-item-title">角色：</span>
         <vxe-pulldown :options="userInfo.roleList" trigger="click" class="right-item-comp" show-popup-shadow transfer  @option-click="roleOptionClickEvent">
           <template #default>
@@ -45,7 +45,7 @@
 
       <vxe-pulldown class="right-item" :options="userPullList" trigger="click" show-popup-shadow transfer @option-click="userOptionClickEvent">
         <template #default>
-          <div class="user-avatar">
+          <div v-if="userInfo" class="user-avatar">
             <vxe-text>{{ userInfo.nickname || userInfo.name }}</vxe-text>
             <img v-if="userInfo.pictureUrl" class="user-picture" :src="userInfo.pictureUrl" />
             <img v-else class="user-picture" src="@/assets/default-picture.png">

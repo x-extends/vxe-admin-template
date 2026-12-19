@@ -18,7 +18,7 @@ import { routeToMenuName } from '@/utils'
 export default {
   data () {
     const xConfig = {
-      visible: 'hidden'
+      visible: false
     }
 
     const yConfig = {
