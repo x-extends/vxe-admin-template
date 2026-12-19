@@ -54,7 +54,6 @@ import bgJpg from '@/assets/bg.jpg'
 
 const layoutMode = ref<'left' | 'center' | 'right'>('center')
 
-
 const bgOptions = ref([
   { label: '城市', value: `linear-gradient(rgba(20,30,40,0.45), rgba(20,30,40,0.55)), url("${bgJpg}") center/cover no-repeat` },
   { label: '几何', value: 'repeating-linear-gradient(45deg, #e0e7f0 0px, #e0e7f0 2px, #f5f7fc 2px, #f5f7fc 12px), linear-gradient(to bottom, #f5f7fc, #e8edf9)' },

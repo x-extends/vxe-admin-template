@@ -26,7 +26,7 @@ const userStore = useUserStore()
 const currRouteName = ref('')
 
 const xConfig = reactive<VxeScrollbarPropTypes.XConfig>({
-  visible: 'hidden'
+  visible: false
 })
 
 const yConfig = reactive<VxeScrollbarPropTypes.YConfig>({

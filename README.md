@@ -76,6 +76,16 @@ npm run update
 npm run serve
 ```
 
+### 检查编码格式
+```
+npm run lint:es
+```
+
+### 修复编码格式
+```
+npm run esfix
+```
+
 ### 打包zip
 ```
 npm run build:zip

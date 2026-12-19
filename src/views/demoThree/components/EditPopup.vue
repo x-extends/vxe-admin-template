@@ -1,13 +1,14 @@
 <template>
-   <vxe-modal
+  <vxe-modal
+    v-model="showPopup"
     show-footer
     destroy-on-close
     resize
     width="70vw"
     height="60vh"
-    v-model="showPopup"
     :title="detailId ? '编辑' : '新增'"
-    :loading="loading">
+    :loading="loading"
+  >
     <vxe-form ref="formRef" v-bind="formOptions"></vxe-form>
 
     <template #footer>
@@ -15,18 +16,16 @@
       <vxe-button type="reset" icon="vxe-icon-repeat" :disabled="loading">重置</vxe-button>
       <vxe-button type="submit" status="primary" icon="vxe-icon-search" :disabled="loading" @click="saveEvent">保存</vxe-button>
     </template>
-   </vxe-modal>
+  </vxe-modal>
 </template>
 
 <script lang="ts" setup>
 import { ref, reactive } from 'vue'
-import { VxeUI, VxeFormProps, VxeFormInstance } from 'vxe-pc-ui'
+import { VxeUI, VxeFormProps } from 'vxe-pc-ui'
 import { DemoVO, getPubAdminDemoDetail, postPubAdminDemoSaveInfo } from '@/api/demo'
 import XEUtils from 'xe-utils'
 
 const emit = defineEmits(['save', 'add'])
-
-const formRef = ref<VxeFormInstance<DemoVO>>()
 
 const showPopup = ref(false)
 const loading = ref(false)
