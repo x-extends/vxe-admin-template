@@ -25,6 +25,15 @@ dist-ssr
 .gemini/
 .qwen/
 
+# AI tools - local state
+.dsh-acl-recovery/
+.workbuddy/
+.codex/
+.cursor/
+.gemini/
+.qwen/
+.agents/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
