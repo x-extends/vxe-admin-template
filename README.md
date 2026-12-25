@@ -66,7 +66,7 @@ git switch v3
 cd vxe-admin-template
 ```
 
-### 设置镜像源(可忽略)
+### 设置镜像源（可忽略）
 ```
 npm config set registry https://registry.npmmirror.com
 ```
