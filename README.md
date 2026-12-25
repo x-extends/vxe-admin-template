@@ -58,17 +58,18 @@ git clone https://github.com/x-extends/vxe-admin-template.git
 
 ### 切换目录
 ```
-cd vxe-admin-template192.168.0.5
-```
-
-### 设置镜像源(可忽略)
-```
-npm config set registry https://registry.npmmirror.com
+cd vxe-admin-template
 ```
 
 ### 更新依赖
 ```
 npm run update
+```
+
+## 安装 Skill（可忽略）
+
+```
+npx skills add https://github.com/x-extends/vxe-skills --skill vxe-ui-v4
 ```
 
 ### 运行项目
